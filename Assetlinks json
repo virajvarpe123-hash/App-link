@@ -1,1 +1,11 @@
 
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "यहाँ आपके ऐप का पैकेज नाम",
+      "sha256_cert_fingerprints": ["यहाँ आपका SHA-256 कोड"]
+    }
+  }
+]
